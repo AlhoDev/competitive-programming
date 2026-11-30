@@ -34,7 +34,7 @@ obi/
 cses/
 atcoder/
 neps/
-leetcode/
+leetcode-completo/
 ```
 
 ## OBI
