@@ -17,14 +17,14 @@ My competitive programming solutions: training for the **OBI** (Brazilian Olympi
 ## Topics
 | Topics | Problems |
 |---|---|
-| Grafos (BFS, DFS, Dijkstra, componentes) | 16 |
+| Graphs (BFS, DFS, Dijkstra, components) | 16 |
 | Two Pointers / Sliding Window | 12 |
-| Guloso | 9 |
-| Programação Dinâmica | 5 |
-| Soma de Prefixos | 5 |
-| Heap / Estruturas de Dados | 5 |
-| Backtracking / Força Bruta | 3 |
-| Busca Binária | 2 |
+| Greedy | 9 |
+| Dynamic Programming | 5 |
+| Prefix Sum | 5 |
+| Heap / Data Structures | 5 |
+| Backtracking | 3 |
+| Binary Search | 2 |
 
 ## Folder's Structure
 
