@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.exe
+*.out
+.vscode/
+input.txt
+output.txt
